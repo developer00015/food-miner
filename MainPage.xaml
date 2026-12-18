@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Food_Miner.MainPage"
+             Title="PWF">
+    <ContentPage.ToolbarItems>
+        <ToolbarItem Text="삭제하기" 
+              Order="Primary" 
+              Priority="0" 
+              Clicked="Delete_button_click" />
+    </ContentPage.ToolbarItems>
+    <AbsoluteLayout>
+        <Grid AbsoluteLayout.LayoutBounds="0,0,1,1" AbsoluteLayout.LayoutFlags="All">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="10"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            <RowDefinition Height="10"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Label
+            BackgroundColor="Gainsboro"></Label>
+        <Label Grid.Row="1" Text="Tip !"
+               Margin="5"
+               FontAttributes="Bold" FontSize="Large">
+        </Label>
+        <Label Grid.Row="2"
+               Margin="5,0"
+               Text="음식 보관 방법과 음식물 쓰레기 구분 및 처리 방법을 전해드려요 "
+               TextColor="DimGray"
+               >
+        </Label>
+        <Label x:Name="TipTip" Grid.Row="3"
+               Margin="5"
+               LineBreakMode="WordWrap"
+               TextColor="Black"
+               FontSize="15"
+               Loaded="TipTip_Loaded">
+        </Label>
+        <Label Grid.Row="4"
+               BackgroundColor="Gainsboro">
+        </Label>
+
+        <Label Grid.Row="5" Text="Memo"
+            Margin="5"
+            BackgroundColor="White"
+            FontAttributes="Bold" FontSize="Large">
+        </Label>
+        <Label Grid.Row="6"
+            Margin="5,0"
+            Text="장보러가기전 꼭 메모하세요"
+            BackgroundColor="White"
+            TextColor="DimGray">
+        </Label>
+        <ScrollView Grid.Row="7">
+            <Label x:Name="lbl_Memo"
+                   Margin="5,0"
+                   Text="아무것도 없네요..."
+                   FontSize="Medium">
+            </Label>
+        </ScrollView>
+    </Grid>
+        <Button x:Name="btn_plus" 
+                Text="+" FontSize="30"
+                Margin="0,0,8,8"
+                Clicked="PlusBtn_Clicked"
+                CornerRadius="100"
+                WidthRequest="75" HeightRequest="75"
+                AbsoluteLayout.LayoutBounds="1, 1, AutoSize, AutoSize"
+                AbsoluteLayout.LayoutFlags="PositionProportional">
+        </Button>
+    </AbsoluteLayout>
+</ContentPage>
+

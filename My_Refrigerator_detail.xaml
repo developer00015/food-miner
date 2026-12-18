@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Food_Miner.My_Refrigerator_detail"
+             Title="PWF">
+    <ContentPage.ToolbarItems>
+        <ToolbarItem Text="삭제하기" 
+                  Order="Primary" 
+                  Priority="0" 
+                  Clicked="Delete_button_click" />
+    </ContentPage.ToolbarItems>
+    <Grid BackgroundColor="White"  Margin="5" >
+        <Grid.RowDefinitions>
+            <RowDefinition Height="20"/>
+            <RowDefinition/>
+            <RowDefinition Height="60"/>
+        </Grid.RowDefinitions>
+        <Grid Grid.Row="0" >
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+            <Label Grid.Column="0" Text="번" ></Label>
+            <Label Grid.Column="1" Text="음식이름" ></Label>
+            <Label Grid.Column="2" Text="유통기한" ></Label>
+        </Grid>
+        <ScrollView Grid.Row="1">
+            <Grid  BackgroundColor="White" >
+            
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                </Grid.ColumnDefinitions>
+                <Label Grid.Column="0" Text=""  x:Name="lbl_ID"></Label>
+                <Label Grid.Column="1" Text="" x:Name="lbl_NAME"></Label>
+                <Label Grid.Column="2" Text="" x:Name="lbl_DEADLINE"></Label>
+            </Grid>
+        </ScrollView>
+        <Grid Grid.Row="3" Margin="4,0,4,4" BackgroundColor="White" >
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+            <Entry Grid.Column="0" x:Name="line" ></Entry>
+            <DatePicker Grid.Column="1" x:Name="deadline_Picker" Format="yyyy-MM-dd" />
+            <Button Grid.Column="2" x:Name="plus_button" 
+                    Clicked="plus_button_Click"
+                    Text="입력"></Button>
+        </Grid>
+    </Grid>
+</ContentPage>
